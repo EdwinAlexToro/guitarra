@@ -3,29 +3,35 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Proyecto en vivo</title>
+  <title>Aprende Guitarra</title>
   <link rel="stylesheet" href="style.css" />
 </head>
 <body>
   <main class="card">
-    <p class="tag">Live Server + OpenCode</p>
-    <h1>Hola, mundo 👋</h1>
+    <p class="tag">Aprendizaje de guitarra</p>
+    <h1>Aprende Guitarra <span aria-hidden="true">🎸</span></h1>
     <p class="lead">
-      Esta página se recarga automáticamente cuando cambia el código.
-      Pídele un cambio al agente y míralo aparecer aquí.
+      Empieza desde cero con lo esencial: acordes básicos, práctica constante y
+      canciones sencillas para ganar confianza con cada sesión.
     </p>
 
-    <section class="info" aria-labelledby="opencode-title">
-      <h2 id="opencode-title">¿Qué es OpenCode?</h2>
-      <p>
-        OpenCode es un agente de IA para programación que trabaja directamente sobre los
-        archivos de tu proyecto. Le describes el cambio que necesitas y él edita el código
-        en disco, para que lo veas al instante en VS Code y en el navegador con Live Server.
-      </p>
-      <p class="nota">✅ Segundo cambio: actualizado por OpenCode para probar el resaltado en VS Code.</p>
+    <section class="info" aria-labelledby="acordes-title">
+      <h2 id="acordes-title">Acordes básicos para empezar</h2>
+      <p>Domina estos acordes y podrás tocar muchas canciones populares:</p>
+      <ul class="chords">
+        <li><span class="chord">Do (C)</span><span class="chord-desc">Sonido alegre y abierto</span></li>
+        <li><span class="chord">Sol (G)</span><span class="chord-desc">Muy usado en canciones acústicas</span></li>
+        <li><span class="chord">Re (D)</span><span class="chord-desc">Brillante, ideal para ritmos suaves</span></li>
+        <li><span class="chord">Mi menor (Em)</span><span class="chord-desc">Fácil de tocar y muy expresivo</span></li>
+      </ul>
     </section>
 
-    <button id="btn" type="button">Mostrar hora</button>
+    <section class="info" aria-labelledby="consejo-title">
+      <h2 id="consejo-title">Consejo rápido</h2>
+      <p id="consejo-texto">Practica 10 minutos al día: la constancia vale más que una sesión larga de vez en cuando.</p>
+    </section>
+
+    <button id="btn" type="button">Mostrar otro consejo</button>
     <p id="salida" class="salida" aria-live="polite"></p>
   </main>
   <script src="script.js"></script>
