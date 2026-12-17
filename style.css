@@ -79,7 +79,7 @@ h1 {
   line-height: 1.6;
 }
 
-.chords {
+.plan {
   list-style: none;
   margin: 14px 0 0;
   padding: 0;
@@ -87,27 +87,30 @@ h1 {
   gap: 10px;
 }
 
-.chords li {
+.plan li {
   display: flex;
-  align-items: center;
-  justify-content: space-between;
-  gap: 12px;
+  align-items: flex-start;
+  gap: 14px;
   padding: 10px 12px;
   background: rgba(96, 165, 250, 0.08);
   border: 1px solid rgba(96, 165, 250, 0.2);
   border-radius: 10px;
 }
 
-.chord {
+.dia {
+  flex: 0 0 92px;
   font-weight: 700;
   color: var(--accent);
-  white-space: nowrap;
 }
 
-.chord-desc {
+.actividad {
   color: var(--muted);
   font-size: 0.95rem;
-  text-align: right;
+  line-height: 1.5;
+}
+
+.actividad strong {
+  color: #dbeafe;
 }
 
 #consejo-texto {
@@ -155,13 +158,13 @@ button:hover {
     font-size: 1rem;
   }
 
-  .chords li {
+  .plan li {
     flex-direction: column;
-    align-items: flex-start;
+    gap: 4px;
   }
 
-  .chord-desc {
-    text-align: left;
+  .dia {
+    flex: none;
   }
 
   button {
