@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Proyecto en vivo</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <main class="card">
+    <p class="tag">Live Server + OpenCode</p>
+    <h1>Hola, mundo 👋</h1>
+    <p class="lead">
+      Esta página se recarga automáticamente cuando cambia el código.
+      Pídele un cambio al agente y míralo aparecer aquí.
+    </p>
+
+    <section class="info" aria-labelledby="opencode-title">
+      <h2 id="opencode-title">¿Qué es OpenCode?</h2>
+      <p>
+        OpenCode es un agente de IA para programación que trabaja directamente sobre los
+        archivos de tu proyecto. Le describes el cambio que necesitas y él edita el código
+        en disco, para que lo veas al instante en VS Code y en el navegador con Live Server.
+      </p>
+    </section>
+
+    <button id="btn" type="button">Mostrar hora</button>
+    <p id="salida" class="salida" aria-live="polite"></p>
+  </main>
+  <script src="script.js"></script>
+</body>
+</html>
